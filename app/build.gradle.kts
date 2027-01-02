@@ -25,8 +25,8 @@ android {
         targetSdk = 37
 
         //！！！升级版本需要改下面配置！！！
-        versionCode = 7
-        versionName = "3.1.0-Alpha.13"
+        versionCode = 8
+        versionName = "3.1.0-Alpha.14-pr48"
         //！！！！！！！！！！！！！！！！！
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
